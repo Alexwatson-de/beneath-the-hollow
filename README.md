@@ -12,10 +12,10 @@ never meant to exist. Something down there listens. And it has learned voices.
 
 | Platform | Download |
 |---|---|
-| **macOS** (Apple Silicon: M1, M2, M3, M4…; macOS 14 Sonoma or later) | [**BeneathTheHollow-0.5.0-mac.zip**](https://github.com/Alexwatson-de/beneath-the-hollow/releases/latest/download/BeneathTheHollow-0.5.0-mac.zip) |
+| **macOS** (Apple Silicon: M1, M2, M3, M4…; macOS 14 Sonoma or later) | [**BeneathTheHollow-0.5.1-mac.zip**](https://github.com/Alexwatson-de/beneath-the-hollow/releases/latest/download/BeneathTheHollow-0.5.1-mac.zip) |
 | Windows | Not available yet (see below) |
 
-All releases: <https://github.com/Alexwatson-de/beneath-the-hollow/releases>
+All releases: <https://github.com/Alexwatson-de/beneath-the-hollow/releases> · also on itch.io: <https://dhruvbansal.itch.io/beneath-the-hollow>
 
 ## How to play on a Mac
 
@@ -68,7 +68,7 @@ any chapter you have reached.
 
 The story continues in Chapter 6 (in development).
 
-## Known issues in 0.5.0
+## Known issues in 0.5.1
 
 * Some large spaces in Chapter 5 (the observation chamber, the gate hall) are darker than intended; keep the torch on.
 * Most Chapter 5 voice lines are temporary placeholder voices.
