@@ -15,7 +15,7 @@ never meant to exist. Something down there listens. And it has learned voices.
 | **macOS** (Apple Silicon: M1, M2, M3, M4…; macOS 14 Sonoma or later) | [**BeneathTheHollow-0.5.0-mac.zip**](https://github.com/Alexwatson-de/beneath-the-hollow/releases/latest/download/BeneathTheHollow-0.5.0-mac.zip) |
 | Windows | Not available yet (see below) |
 
-All releases: <https://github.com/Alexwatson-de/beneath-the-hollow/releases> · also on itch.io: <https://dhruvbansal.itch.io/beneath-the-hollow>
+All releases: <https://github.com/Alexwatson-de/beneath-the-hollow/releases>
 
 ## How to play on a Mac
 
