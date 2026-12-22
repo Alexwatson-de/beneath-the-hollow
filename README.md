@@ -19,7 +19,8 @@ All releases: <https://github.com/Alexwatson-de/beneath-the-hollow/releases> · 
 
 ## How to play on a Mac
 
-1. Download the zip above and double-click it to unzip. You get **BeneathTheHollow.app**.
+1. Download the zip above and double-click it to unzip. You get a folder with **BeneathTheHollow.app** and a short
+   *How to open on a Mac* note.
 2. Drag **BeneathTheHollow.app** into your **Applications** folder.
 3. Double-click it. The first time, macOS says it can't check the app for malicious software and won't open it,
    because the game is not signed through Apple's paid developer programme. Click **Done**, then:
